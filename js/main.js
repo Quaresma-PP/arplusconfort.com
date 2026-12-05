@@ -22,8 +22,13 @@
     q.forEach(function (v, k) { if (!u.searchParams.has(k)) u.searchParams.append(k, v); });
     return u.toString();
   }
+  var kitImg = document.getElementById("kit-img");
+  var kitAlt = { "1": "1 ArPlus 3 em 1", "2": "Kit com 2 ArPlus 3 em 1", "3": "Kit com 3 ArPlus 3 em 1" };
+  ["1", "2", "3"].forEach(function (n) { var im = new Image(); im.src = "media/kit" + n + ".jpg"; });
   function atualiza() {
-    if (btn) btn.href = urlCheckout(kitAtual());
+    var kit = kitAtual();
+    if (btn) btn.href = urlCheckout(kit);
+    if (kitImg && kitAlt[kit]) { kitImg.src = "media/kit" + kit + ".jpg"; kitImg.alt = kitAlt[kit]; }
     document.querySelectorAll(".kit").forEach(function (k) {
       var i = k.querySelector("input");
       k.classList.toggle("is-on", !!(i && i.checked));
@@ -32,20 +37,6 @@
   document.querySelectorAll('input[name="kit"]').forEach(function (r) { r.addEventListener("change", atualiza); });
   if (btn) btn.addEventListener("click", function () { btn.href = urlCheckout(kitAtual()); });
   atualiza();
-
-  // Barra fixa: aparece depois do topo e some quando a oferta está na tela
-  var sticky = document.getElementById("sticky");
-  var oferta = document.getElementById("oferta");
-  var visOferta = false;
-  function onScroll() {
-    var show = window.scrollY > 700 && !visOferta;
-    sticky.classList.toggle("on", show);
-  }
-  if ("IntersectionObserver" in window && oferta) {
-    new IntersectionObserver(function (e) { visOferta = e[0].isIntersecting; onScroll(); }, { threshold: 0.15 }).observe(oferta);
-  }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
 
   // Vídeos em loop: só tocam quando estão na tela (economiza dados no celular)
   var vids = document.querySelectorAll("video.loop");
