@@ -4,10 +4,10 @@
   var hoje = ("0" + d.getDate()).slice(-2) + "/" + ("0" + (d.getMonth() + 1)).slice(-2) + "/" + d.getFullYear();
   document.querySelectorAll(".js-hoje").forEach(function (el) { el.textContent = hoje; });
 
-  // Checkout por kit, repassando UTMs e demais parâmetros do anúncio
+  // Checkout por kit (links de produto da CartPanda), mantendo UTMs e o que a UTMify acrescentar
   var CHECKOUT = {
-    "1": "https://pagamentosprotegidos.com/checkout?cid=87542511459",
-    "2": "https://pagamentosprotegidos.com/checkout?cid=40473648541"
+    "1": "/checkout/214715684:1",
+    "2": "/checkout/215035282:1"
   };
   var btn = document.getElementById("btn-comprar");
   function kitAtual() {
@@ -15,15 +15,14 @@
     return r ? r.value : "2";
   }
   function urlCheckout(kit) {
-    var base = CHECKOUT[kit] || CHECKOUT["2"];
-    var u = new URL(base);
+    var u = new URL(btn.href);
+    u.pathname = CHECKOUT[kit] || CHECKOUT["2"];
     var q = new URLSearchParams(window.location.search);
     q.forEach(function (v, k) { if (!u.searchParams.has(k)) u.searchParams.append(k, v); });
     return u.toString();
   }
   function atualiza() {
-    var kit = kitAtual();
-    if (btn) btn.href = urlCheckout(kit);
+    if (btn) btn.href = urlCheckout(kitAtual());
     document.querySelectorAll(".kit").forEach(function (k) {
       var i = k.querySelector("input");
       k.classList.toggle("is-on", !!(i && i.checked));
