@@ -7,7 +7,8 @@
   // Checkout por kit (links de produto da CartPanda), mantendo UTMs e o que a UTMify acrescentar
   var CHECKOUT = {
     "1": "/checkout/214715684:1",
-    "2": "/checkout/215035282:1"
+    "2": "/checkout/215035282:1",
+    "3": "/checkout/215041013:1"
   };
   var btn = document.getElementById("btn-comprar");
   function kitAtual() {
