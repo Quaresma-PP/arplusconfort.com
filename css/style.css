@@ -162,26 +162,3 @@ td.hl{background:#EEF5FF}
   .kit__preco{font-size:21px}
   .btn--buy{font-size:19px}
 }
-
-/* Brindes (v6) */
-:root{color-scheme:light}
-.kit input{-webkit-appearance:none;appearance:none;width:22px;height:22px;border:2px solid #B8C2D1;border-radius:50%;background:#fff;display:grid;place-content:center;cursor:pointer}
-.kit input::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--blue);transform:scale(0);transition:transform .12s}
-.kit input:checked{border-color:var(--blue)}
-.kit input:checked::before{transform:scale(1)}
-.kit input:focus-visible{outline:3px solid rgba(30,111,224,.35);outline-offset:2px}
-.gift-banner{background:#FFF8E1;border:2px solid #F2B705;color:#4A3500;border-radius:12px;padding:10px 12px;font-size:14.5px;text-align:center;margin:0 0 16px}
-.kit__nudge{font-size:13.5px;color:var(--muted);margin-top:6px;font-weight:700}
-.kit__gifts{margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
-.kit__gifts-h{font-size:13.5px;font-weight:800;color:#B3261E;text-transform:uppercase;letter-spacing:.02em;margin-bottom:8px}
-.gift{display:flex;gap:10px;align-items:center;background:#FFFBEA;border:2px solid #F2B705;border-radius:12px;padding:8px;margin-bottom:8px}
-.gift img{width:64px;height:64px;object-fit:cover;border-radius:9px;flex:none;background:#f3f4f6}
-.gift__t{display:flex;flex-direction:column;line-height:1.25}
-.gift__t b{font-size:15px;color:var(--navy)}
-.gift__t span{font-size:13px;color:var(--muted);margin:2px 0}
-.gift__t em{font-style:normal;font-size:13.5px;font-weight:800;color:var(--ok)}
-.gift__t em s{color:var(--muted);font-weight:600;margin-right:4px}
-.oferta__media{position:relative;width:280px;max-width:100%;margin:0 auto}
-.oferta__tag{position:absolute;top:10px;left:-4px;z-index:2;background:#B3261E;color:#fff;font-weight:800;font-size:13px;border-radius:99px;padding:5px 11px;box-shadow:0 2px 8px rgba(0,0,0,.18);transition:opacity .2s}
-.oferta__tag[hidden]{display:none}
-.oferta__resumo{text-align:center;font-size:14.5px;color:var(--navy);margin:14px 0 12px}
