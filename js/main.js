@@ -29,6 +29,11 @@
     var kit = kitAtual();
     if (btn) btn.href = urlCheckout(kit);
     if (kitImg && kitAlt[kit]) { kitImg.src = "media/kit" + kit + ".jpg"; kitImg.alt = kitAlt[kit]; }
+    var tag = document.getElementById("kit-tag"), res = document.getElementById("kit-resumo");
+    var TAG = { "1": "", "2": "+ Película grátis", "3": "+ 2 brindes grátis" };
+    var RES = { "1": "1 ArPlus", "2": "2 ArPlus + película solar transparente", "3": "3 ArPlus + película solar transparente + ventilador portátil" };
+    if (tag) { tag.textContent = TAG[kit]; tag.hidden = !TAG[kit]; }
+    if (res) { res.innerHTML = "Você recebe: <b>" + RES[kit] + "</b>"; }
     document.querySelectorAll(".kit").forEach(function (k) {
       var i = k.querySelector("input");
       k.classList.toggle("is-on", !!(i && i.checked));
