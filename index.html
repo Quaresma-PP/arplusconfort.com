@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=6">
 <script>
   window.pixelId = "6b090752db1a4326ca787d10";
   var a = document.createElement("script");
@@ -231,9 +231,11 @@
 
   <!-- OFERTA -->
   <section class="oferta" id="oferta">
-    <img class="oferta__img" id="kit-img" src="media/kit2.jpg" alt="Kit com 2 ArPlus 3 em 1" width="640" height="640" loading="lazy">
+    <div class="oferta__media"><span class="oferta__tag" id="kit-tag">+ Película grátis</span>
+    <img class="oferta__img" id="kit-img" src="media/kit2.jpg" alt="Kit com 2 ArPlus 3 em 1" width="640" height="640" loading="lazy"></div>
     <h2 class="oferta__h">Garanta o seu ArPlus</h2>
     <p class="oferta__sub">Escolha o kit:</p>
+    <div class="gift-banner">🎁 <b>Presente de Natal:</b> os kits de 2 e 3 unidades levam brindes grátis, só enquanto durar o estoque.</div>
 
     <label class="kit">
       <input type="radio" name="kit" value="1">
@@ -241,6 +243,7 @@
         <div class="kit__row"><span class="kit__nome">1 ArPlus</span><span class="kit__preco">R$ 397,90</span></div>
         <div class="kit__uso">Para 1 cômodo, como o seu quarto</div>
         <div class="kit__row kit__det"><span><s>R$ 795,80</s> · 50% OFF</span><span>12x de R$ 43,07</span></div>
+        <div class="kit__nudge">Sem brinde. Leve 2 e ganhe a película grátis.</div>
       </div>
     </label>
 
@@ -252,21 +255,24 @@
         <div class="kit__uso">Para o casal: quarto e sala fresquinhos</div>
         <div class="kit__row kit__det"><span><s>R$ 1.591,60</s></span><span>12x de R$ 71,21</span></div>
         <div class="kit__cada">R$ 328,95 cada</div>
+        <div class="kit__gifts"><div class="kit__gifts-h">🎁 + 1 brinde grátis</div><div class="gift"><img src="media/brinde-pelicula.webp" alt="Película solar transparente" width="64" height="64" loading="lazy"><div class="gift__t"><b>Película solar transparente</b><span>Barra o calor do sol na janela sem escurecer a casa nem tapar a vista.</span><em><s>R$ 79,90</s> GRÁTIS</em></div></div></div>
       </div>
     </label>
 
     <label class="kit kit--top">
-      <span class="kit__badge kit__badge--alt">Melhor preço por unidade</span>
+      <span class="kit__badge kit__badge--alt">Melhor preço + 2 brindes</span>
       <input type="radio" name="kit" value="3">
       <div class="kit__body">
         <div class="kit__row"><span class="kit__nome">3 ArPlus</span><span class="kit__preco">R$ 897,00</span></div>
         <div class="kit__uso">Para a família toda: a casa inteira gelada</div>
         <div class="kit__row kit__det"><span><s>R$ 2.387,40</s> · economize 62%</span><span>12x de R$ 97,09</span></div>
         <div class="kit__cada">R$ 299,00 cada</div>
+        <div class="kit__gifts"><div class="kit__gifts-h">🎁 + 2 brindes grátis</div><div class="gift"><img src="media/brinde-pelicula.webp" alt="Película solar transparente" width="64" height="64" loading="lazy"><div class="gift__t"><b>Película solar transparente</b><span>Barra o calor do sol na janela sem escurecer a casa nem tapar a vista.</span><em><s>R$ 79,90</s> GRÁTIS</em></div></div><div class="gift"><img src="media/brinde-ventilador.webp" alt="Ventilador portátil para carro" width="64" height="64" loading="lazy"><div class="gift__t"><b>Ventilador portátil para carro</b><span>Direcione a brisa para o motorista e passageiro.</span><em><s>R$ 49,90</s> GRÁTIS</em></div></div></div>
       </div>
     </label>
 
     <a class="btn btn--buy" id="btn-comprar" href="https://pagamentosprotegidos.com/checkout/215035282:1">Comprar agora no site oficial<small>Frete grátis · Pix ou cartão em até 12x</small></a>
+    <p class="oferta__resumo" id="kit-resumo">Você recebe: <b>2 ArPlus + película solar transparente</b></p>
 
     <ul class="selos">
       <li>🔒 Compra 100% segura</li>
@@ -332,6 +338,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=5"></script>
+<script src="js/main.js?v=6"></script>
 </body>
 </html>
